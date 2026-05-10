@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: vk-ai-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: AI_PROVIDER
+        value: mock
+      - key: VK_API_VERSION
+        value: 5.199
+      - key: MAX_INPUT_CHARS
+        value: 4000
+      - key: MAX_VK_MESSAGE_CHARS
+        value: 3500
+      - key: RATE_LIMIT_WINDOW_MS
+        value: 60000
+      - key: RATE_LIMIT_MAX
+        value: 5
